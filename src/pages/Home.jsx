@@ -36,9 +36,9 @@ export default function Home() {
             <ShinyText>Currently on OJT · documenting the journey</ShinyText>
           </motion.div>
 
-          <h1 className="max-w-4xl text-5xl leading-[1.05] font-bold sm:text-7xl">
-            <SplitText text="Hi, I'm" className="block text-neutral-400" />
-            <SplitText text={profile.name} delay={0.25} className="text-gradient block" />
+          <h1 className="max-w-4xl text-[clamp(2.25rem,10.5vw,4.5rem)] leading-[1.05] font-bold break-words">
+            <SplitText text="Hi, I'm" className="block text-neutral-500" />
+            <SplitText text={profile.name} delay={0.25} className="block text-white" />
           </h1>
 
           <motion.p
