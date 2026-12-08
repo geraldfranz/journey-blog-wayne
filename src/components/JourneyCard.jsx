@@ -18,10 +18,10 @@ export default function JourneyCard({ entry }) {
         )}
         <div className="flex h-full flex-col p-6">
           <div className="mb-4 flex items-center justify-between gap-3">
-            <span className="rounded-full border border-violet-400/25 bg-violet-400/10 px-2.5 py-0.5 font-mono text-[11px] uppercase tracking-wider text-violet-300">
+            <span className="rounded-full border border-white/15 bg-white/[0.06] px-2.5 py-0.5 font-mono text-[11px] uppercase tracking-wider text-neutral-200">
               {entry.phase}
             </span>
-            <span className="flex items-center gap-1.5 text-xs text-zinc-500">
+            <span className="flex items-center gap-1.5 text-xs text-neutral-500">
               <CalendarDays size={13} />
               {formatDate(entry.date)}
             </span>
@@ -31,15 +31,15 @@ export default function JourneyCard({ entry }) {
             {entry.title}
             <ArrowUpRight
               size={18}
-              className="mt-1 shrink-0 text-zinc-600 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-2"
+              className="mt-1 shrink-0 text-neutral-600 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-white"
             />
           </h3>
-          <p className="text-sm leading-relaxed text-zinc-400">{entry.excerpt}</p>
+          <p className="text-sm leading-relaxed text-neutral-400">{entry.excerpt}</p>
 
           {entry.tags?.length > 0 && (
             <div className="mt-5 flex flex-wrap gap-1.5">
               {entry.tags.map((t) => (
-                <span key={t} className="font-mono text-[11px] text-zinc-500">
+                <span key={t} className="font-mono text-[11px] text-neutral-500">
                   #{t.replace(/\s+/g, "-")}
                 </span>
               ))}

@@ -32,12 +32,12 @@ export default function Home() {
             transition={{ duration: 0.5 }}
             className="mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-white/[0.03] px-3 py-1 text-xs"
           >
-            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
+            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-white" />
             <ShinyText>Currently on OJT · documenting the journey</ShinyText>
           </motion.div>
 
           <h1 className="max-w-4xl text-5xl leading-[1.05] font-bold sm:text-7xl">
-            <SplitText text="Hi, I'm" className="block text-zinc-400" />
+            <SplitText text="Hi, I'm" className="block text-neutral-400" />
             <SplitText text={profile.name} delay={0.25} className="text-gradient block" />
           </h1>
 
@@ -45,7 +45,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 1.1 }}
-            className="mt-6 max-w-xl text-lg leading-relaxed text-zinc-400"
+            className="mt-6 max-w-xl text-lg leading-relaxed text-neutral-400"
           >
             {profile.role}. {profile.tagline}
           </motion.p>
@@ -58,14 +58,14 @@ export default function Home() {
           >
             <Link
               to="/journey"
-              className="group inline-flex items-center gap-2 rounded-full bg-zinc-100 px-6 py-3 text-sm font-semibold text-ink transition hover:bg-white"
+              className="group inline-flex items-center gap-2 rounded-full bg-neutral-100 px-6 py-3 text-sm font-semibold text-ink transition hover:bg-white"
             >
               Read my journey
               <ArrowRight size={16} className="transition group-hover:translate-x-0.5" />
             </Link>
             <Link
               to="/about"
-              className="inline-flex items-center gap-2 rounded-full border border-line bg-white/[0.03] px-6 py-3 text-sm font-semibold text-zinc-200 transition hover:border-white/20 hover:bg-white/[0.06]"
+              className="inline-flex items-center gap-2 rounded-full border border-line bg-white/[0.03] px-6 py-3 text-sm font-semibold text-neutral-200 transition hover:border-white/20 hover:bg-white/[0.06]"
             >
               About me
             </Link>
@@ -79,8 +79,8 @@ export default function Home() {
           {milestones.map(({ icon: Icon, label, text }, i) => (
             <ScrollReveal key={label} delay={i * 0.08} y={12} className="bg-ink-2 p-5 sm:p-6">
               <Icon size={20} className="mb-4 text-accent" />
-              <p className="font-display font-semibold text-zinc-100">{label}</p>
-              <p className="text-sm text-zinc-500">{text}</p>
+              <p className="font-display font-semibold text-neutral-100">{label}</p>
+              <p className="text-sm text-neutral-500">{text}</p>
             </ScrollReveal>
           ))}
         </div>
@@ -95,7 +95,7 @@ export default function Home() {
         ].map((s, i) => (
           <ScrollReveal key={s.l} delay={i * 0.08}>
             <p className="text-gradient font-display text-4xl font-bold sm:text-5xl">{s.n}</p>
-            <p className="mt-1 text-xs text-zinc-500 sm:text-sm">{s.l}</p>
+            <p className="mt-1 text-xs text-neutral-500 sm:text-sm">{s.l}</p>
           </ScrollReveal>
         ))}
       </section>
@@ -109,7 +109,7 @@ export default function Home() {
           </div>
           <Link
             to="/journey"
-            className="hidden shrink-0 items-center gap-1.5 text-sm text-zinc-400 transition hover:text-zinc-100 sm:inline-flex"
+            className="hidden shrink-0 items-center gap-1.5 text-sm text-neutral-400 transition hover:text-neutral-100 sm:inline-flex"
           >
             View all <ArrowRight size={15} />
           </Link>
@@ -125,7 +125,7 @@ export default function Home() {
 
         <Link
           to="/journey"
-          className="mt-6 inline-flex items-center gap-1.5 text-sm text-zinc-400 sm:hidden"
+          className="mt-6 inline-flex items-center gap-1.5 text-sm text-neutral-400 sm:hidden"
         >
           View all entries <ArrowRight size={15} />
         </Link>

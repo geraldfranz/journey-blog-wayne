@@ -36,10 +36,10 @@ export default function Navbar() {
     >
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
         <Link to="/" className="group flex items-center gap-2.5">
-          <span className="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-violet-500 to-cyan-400 font-display text-sm font-bold text-ink">
+          <span className="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-white to-neutral-400 font-display text-sm font-bold text-ink">
             W
           </span>
-          <span className="font-display text-lg font-semibold text-zinc-100">
+          <span className="font-display text-lg font-semibold text-neutral-100">
             Wayne<span className="text-gradient">.</span>
           </span>
         </Link>
@@ -51,7 +51,7 @@ export default function Navbar() {
               <NavLink
                 to={l.to}
                 className={`relative z-10 block rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
-                  isActive(l.to) ? "text-zinc-50" : "text-zinc-400 hover:text-zinc-100"
+                  isActive(l.to) ? "text-neutral-50" : "text-neutral-400 hover:text-neutral-100"
                 }`}
               >
                 {l.label}
@@ -69,7 +69,7 @@ export default function Navbar() {
 
         <Link
           to="/contact"
-          className="hidden rounded-full bg-zinc-100 px-4 py-1.5 text-sm font-semibold text-ink transition hover:bg-white md:inline-block"
+          className="hidden rounded-full bg-neutral-100 px-4 py-1.5 text-sm font-semibold text-ink transition hover:bg-white md:inline-block"
         >
           Say hi
         </Link>
@@ -77,7 +77,7 @@ export default function Navbar() {
         {/* Mobile toggle */}
         <button
           onClick={() => setOpen((o) => !o)}
-          className="grid h-10 w-10 place-items-center rounded-lg border border-line text-zinc-300 md:hidden"
+          className="grid h-10 w-10 place-items-center rounded-lg border border-line text-neutral-300 md:hidden"
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
         >
@@ -100,7 +100,7 @@ export default function Navbar() {
                 <NavLink
                   to={l.to}
                   className={`block border-b border-line py-3.5 font-display text-lg ${
-                    isActive(l.to) ? "text-gradient" : "text-zinc-300"
+                    isActive(l.to) ? "text-gradient" : "text-neutral-300"
                   }`}
                 >
                   {l.label}

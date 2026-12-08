@@ -4,7 +4,7 @@ import { useRef } from "react";
 export default function SpotlightCard({
   children,
   className = "",
-  spotlightColor = "rgba(167, 139, 250, 0.14)",
+  spotlightColor = "rgba(255, 255, 255, 0.08)",
 }) {
   const ref = useRef(null);
 

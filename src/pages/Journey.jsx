@@ -23,7 +23,7 @@ export default function Journey() {
         <h1 className="text-4xl font-bold sm:text-6xl">
           <SplitText text="From freshman to OJT." stagger={0.025} />
         </h1>
-        <p className="mt-5 text-zinc-400">
+        <p className="mt-5 text-neutral-400">
           A timeline of my years in Computer Science — the subjects, projects, struggles and wins
           that got me here.
         </p>
@@ -37,13 +37,13 @@ export default function Journey() {
               key={p}
               onClick={() => setFilter(p)}
               className={`relative rounded-full px-4 py-1.5 text-sm font-medium whitespace-nowrap transition-colors ${
-                filter === p ? "text-ink" : "text-zinc-400 hover:text-zinc-100"
+                filter === p ? "text-ink" : "text-neutral-400 hover:text-neutral-100"
               }`}
             >
               {filter === p && (
                 <motion.span
                   layoutId="chip"
-                  className="absolute inset-0 rounded-full bg-zinc-100"
+                  className="absolute inset-0 rounded-full bg-neutral-100"
                   transition={{ type: "spring", stiffness: 400, damping: 34 }}
                 />
               )}
@@ -56,7 +56,7 @@ export default function Journey() {
       {groups.length > 0 ? (
         <Timeline key={filter} groups={groups} />
       ) : (
-        <p className="rounded-2xl border border-dashed border-line p-10 text-center text-zinc-500">
+        <p className="rounded-2xl border border-dashed border-line p-10 text-center text-neutral-500">
           No entries for {filter} yet — coming soon.
         </p>
       )}
